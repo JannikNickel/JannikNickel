@@ -36,26 +36,26 @@
 <text x="25" y="35" font-size="0" class="header">Most Used Languages</text>
 <g transform="translate(25, 60)">
 <use xlink:href="#mask" />
-<rect x="0" y="0" width="311.73904508274677" height="10" fill="#178600" mask="url(#mask)" />
+<rect x="0" y="0" width="311.23363302214227" height="10" fill="#178600" mask="url(#mask)" />
 <circle cx="5" cy="30" r="5" fill="#178600" />
-<text x="15" y="35" font-size="0" class="language-label">C# <tspan opacity="0.7">(64.95%)</tspan></text>
-<rect x="311.73904508274677" y="0" width="66.98352455229762" height="10" fill="#f34b7d" mask="url(#mask)" />
+<text x="15" y="35" font-size="0" class="language-label">C# <tspan opacity="0.7">(64.84%)</tspan></text>
+<rect x="311.23363302214227" y="0" width="64.12569905593759" height="10" fill="#f34b7d" mask="url(#mask)" />
 <circle cx="257.5" cy="30" r="5" fill="#f34b7d" />
-<text x="267.5" y="35" font-size="0" class="language-label">C++ <tspan opacity="0.7">(13.95%)</tspan></text>
-<rect x="378.7225696350444" y="0" width="25.34813228620343" height="10" fill="#555555" mask="url(#mask)" />
+<text x="267.5" y="35" font-size="0" class="language-label">C++ <tspan opacity="0.7">(13.36%)</tspan></text>
+<rect x="375.3593320780799" y="0" width="24.266664280200537" height="10" fill="#555555" mask="url(#mask)" />
 <circle cx="5" cy="55" r="5" fill="#555555" />
-<text x="15" y="60" font-size="0" class="language-label">C <tspan opacity="0.7">(5.28%)</tspan></text>
-<rect x="404.07070192124786" y="0" width="21.001196771651404" height="10" fill="#3572A5" mask="url(#mask)" />
+<text x="15" y="60" font-size="0" class="language-label">C <tspan opacity="0.7">(5.06%)</tspan></text>
+<rect x="399.6259963582804" y="0" width="20.105189044538744" height="10" fill="#3572A5" mask="url(#mask)" />
 <circle cx="257.5" cy="55" r="5" fill="#3572A5" />
-<text x="267.5" y="60" font-size="0" class="language-label">Python <tspan opacity="0.7">(4.38%)</tspan></text>
-<rect x="425.07189869289925" y="0" width="14.746313758526046" height="10" fill="#dea584" mask="url(#mask)" />
+<text x="267.5" y="60" font-size="0" class="language-label">Python <tspan opacity="0.7">(4.19%)</tspan></text>
+<rect x="419.73118540281916" y="0" width="14.117168133268038" height="10" fill="#dea584" mask="url(#mask)" />
 <circle cx="5" cy="80" r="5" fill="#dea584" />
-<text x="15" y="85" font-size="0" class="language-label">Rust <tspan opacity="0.7">(3.07%)</tspan></text>
-<rect x="439.8182124514253" y="0" width="11.07337916791217" height="10" fill="#CACDD3" mask="url(#mask)" />
+<text x="15" y="85" font-size="0" class="language-label">Rust <tspan opacity="0.7">(2.94%)</tspan></text>
+<rect x="433.8483535360872" y="0" width="10.600937839564127" height="10" fill="#CACDD3" mask="url(#mask)" />
 <circle cx="257.5" cy="80" r="5" fill="#CACDD3" />
-<text x="267.5" y="85" font-size="0" class="language-label">ShaderLab <tspan opacity="0.7">(2.31%)</tspan></text>
-<rect x="450.8915916193375" y="0" width="29.108408380662517" height="10" fill="#999999" mask="url(#mask)" />
+<text x="267.5" y="85" font-size="0" class="language-label">ShaderLab <tspan opacity="0.7">(2.21%)</tspan></text>
+<rect x="444.44929137565134" y="0" width="35.55070862434866" height="10" fill="#999999" mask="url(#mask)" />
 <circle cx="5" cy="105" r="5" fill="#999999" />
-<text x="15" y="110" font-size="0" class="language-label">Other <tspan opacity="0.7">(6.06%)</tspan></text>
+<text x="15" y="110" font-size="0" class="language-label">Other <tspan opacity="0.7">(7.41%)</tspan></text>
 </g>
 </svg>
